@@ -1,0 +1,27 @@
+{
+  "name": "icb-volume-bot",
+  "version": "1.0.0",
+  "description": "EVM trading bot on ICB Network",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "force-sell": "tsx src/force-sell.ts",
+    "reset-db": "tsx src/reset-db.ts",
+    "check-balance": "tsx src/check-balance.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.11.1",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20.12.7",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5"
+  }
+}

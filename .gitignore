@@ -1,0 +1,15 @@
+node_modules/
+.env
+bot.db
+bot.db-wal
+bot.db-shm
+.DS_Store
+
+# Agentic / AI Generated files (ignored for open source)
+AGENTS.md
+ARCHITECTURE.md
+TASKS.md
+tasks/
+implementation_plan.md
+walkthrough.md
+task.md
